@@ -1,4 +1,4 @@
-/* Orchestrate Solutions — Interactions */
+/* Orchestrate — Interactions */
 (function () {
   'use strict';
 

@@ -1,5 +1,5 @@
 /**
- * Orchestrate Solutions — Remote Badge
+ * Orchestrate — Remote Badge
  * <cup-powered-by> web component
  *
  * Usage: Add to any site footer:
