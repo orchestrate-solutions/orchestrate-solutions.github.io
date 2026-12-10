@@ -1,12 +1,13 @@
 /* ========================================
    Orchestrate Solutions — Design System v3
    ----------------------------------------
-   Warm, clean, breathing — designed for light
+   Warm, clean, breathing — follows system appearance
    Pages: index, about, products, blog, 404
    ======================================== */
 
 /* ── Tokens ── */
 :root {
+  color-scheme: light dark;
   /* Surface hierarchy — white → warm → tinted */
   --bg:          #ffffff;
   --bg-warm:     #faf8f5;
@@ -785,4 +786,35 @@ strong { font-weight: 600; color: var(--text); }
   .community-strip { flex-direction: column; text-align: center; }
   .hero { min-height: auto; padding: calc(var(--s7) + 2rem) 0 var(--s5); }
   .section { padding: var(--s5) 0; }
+}
+
+/* System appearance: legacy editorial and product routes. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #191815;
+    --bg-warm: #211f1a;
+    --bg-tint: #29251f;
+    --bg-dark: #141310;
+    --surface: #25221d;
+    --surface-h: #2d2922;
+    --border: #403b33;
+    --border-h: #62584a;
+    --text: #f2eee6;
+    --text-soft: #bfb7a9;
+    --text-faint: #a99e8e;
+    --text-on-dark: #eee5d8;
+    --accent: #edb667;
+    --accent-h: #f4c785;
+    --accent-soft: #3b2a19;
+    --accent-glow: rgba(237,182,103,.12);
+    --sky: #79c4f0;
+    --sky-soft: #203442;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,.2);
+    --shadow-md: 0 4px 12px rgba(0,0,0,.25);
+    --shadow-lg: 0 8px 30px rgba(0,0,0,.3);
+  }
+  .nav { background: rgba(25,24,21,.94); }
+  .btn--primary, .btn--nav:hover { color: #191815; }
+  .footer__copy { color: var(--text-soft); }
+  .footer__link { color: var(--text-soft); }
 }
