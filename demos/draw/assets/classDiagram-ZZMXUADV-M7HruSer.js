@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./chunk-TICWLB2K-CUSP4mX0.js";import"./chunk-POPQ4Y6H-CrIdtI_O.js";import{fr as i}from"./dist-DPP8cXU1.js";import"./chunk-F27PBJKO-_4etwq0f.js";var a={parser:t,get db(){return new r},renderer:n,styles:e,init:i(e=>{e.class||={},e.class.arrowMarkerAbsolute=e.arrowMarkerAbsolute},`init`)};export{a as diagram};
